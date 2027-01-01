@@ -1,16 +1,21 @@
+<!-- PREMIUM HEADER -->
 <div align="center">
 
-<img src="https://github.com/techprospera7.png?size=400" width="200" alt="TECHPROSPERA Logo"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:003B8E,100:00D4FF&height=220&section=header&text=TECHPROSPERA&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Innovate.%20Develop.%20Deliver.&descSize=20&descAlignY=60"/>
+
+<img src="https://github.com/techprospera7.png?size=400" width="160" alt="TECHPROSPERA Logo"/>
 
 # TECHPROSPERA
 
-### Innovate. Develop. Deliver.
+### Software Development & Technology Solutions
 
-**Software Development & Technology Solutions**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00A8FF&center=true&vCenter=true&width=600&lines=Web+%26+Mobile+Development;AI+%26+Machine+Learning;IoT+%26+Smart+Systems;Innovate.+Develop.+Deliver." alt="Technology services"/>
 
-🌐 Web | 📱 Mobile | 🤖 AI/ML | 📡 IoT | 🛰️ GIS
+<br/>
 
-[![Contact Us](https://img.shields.io/badge/Contact_Us-Email-0078D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:techprospera7@gmail.com)
+[![Email](https://img.shields.io/badge/Contact_Us-0078D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:techprospera7@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/techprospera7)
+![Location](https://img.shields.io/badge/India-FF9933?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
@@ -18,100 +23,105 @@
 
 ## 🚀 About TECHPROSPERA
 
+**Innovating ideas. Developing solutions. Delivering impact.**
+
 TECHPROSPERA is a freelance software development and
-technology solutions brand dedicated to building innovative,
-scalable and customized digital solutions.
+technology solutions brand helping startups, businesses
+and students bring their digital ideas to life.
 
-We support startups, businesses and students in transforming
-their ideas into practical technology solutions.
-
-### 🎯 Our Mission
-
-To innovate, develop and deliver reliable digital solutions
-that solve real-world problems.
+We focus on modern, scalable and customized solutions
+with an emphasis on practical implementation.
 
 ---
 
-## 🛠️ Our Services
+## 🛠️ Our Expertise
 
-| Service | Description |
-|---|---|
-| 🌐 Web Development | Professional websites & web applications |
-| 📱 Mobile Development | Android & mobile applications |
-| 🤖 AI & ML | Intelligent systems & automation |
-| 📡 IoT | Smart devices & connected systems |
-| 🐍 Python | Custom software & automation |
-| 🛒 E-commerce | Online shopping platforms |
-| 📊 Data Analytics | Dashboards & data visualization |
-| 🛰️ GIS | Geospatial analysis & remote sensing |
-| 🎓 Mentoring | Technical project guidance |
+| Technology | Services |
+|:---|:---|
+| 🌐 Web Development | Websites, Web Apps & Portals |
+| 📱 Mobile Development | Android & Mobile Applications |
+| 🤖 AI & ML | Intelligent Systems & Automation |
+| 📡 IoT | Smart Devices & Connected Systems |
+| 🐍 Python | Software & Automation |
+| 🛒 E-commerce | Online Shopping Platforms |
+| 📊 Data Analytics | Dashboards & Visualization |
+| 🛰️ GIS | Remote Sensing & Geospatial Analysis |
+| 🎓 Mentoring | Technical Project Guidance |
 
 ---
 
 ## 💻 Technology Stack
 
+<div align="center">
+
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" />
 
 ### Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<img src="https://skillicons.dev/icons?i=react,html,css,js,vscode&theme=dark" />
 
 ### AI & Data Science
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+<img src="https://skillicons.dev/icons?i=tensorflow,python&theme=dark" />
 
 ### Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=techprospera7&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=techprospera7&layout=compact&theme=tokyonight)
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 </div>
 
 ---
 
-## 🤝 Why Choose TECHPROSPERA?
+## ⚡ What Makes Us Different?
 
-- Customized Technology Solutions
-- Innovation & Creativity
-- Modern Development Technologies
-- Project-Based Collaboration
-- Technical Guidance & Mentoring
+- Customized Software Solutions
+- Modern Technology Integration
+- Creative & Professional Development
+- Practical Project Implementation
+- Technical Collaboration & Mentoring
+- Client-Focused Approach
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=techprospera7&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=techprospera7&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=techprospera7&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Let's Collaborate
+
+We are open to:
+
+- Freelance Software Projects
+- Startup Collaborations
+- Website & App Development
+- AI & IoT Projects
+- Technical Consulting
+- Student Project Mentoring
 
 ---
 
 ## 📬 Connect With Us
 
-[![Email](https://img.shields.io/badge/Email-techprospera7@gmail.com-0078D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:techprospera7@gmail.com)
-
-[![GitHub](https://img.shields.io/badge/GitHub-techprospera7-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/techprospera7)
-
----
-
 <div align="center">
+
+[![Email](https://img.shields.io/badge/Email_TECHPROSPERA-0078D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:techprospera7@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/Visit_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/techprospera7)
 
 ### ⚡ Let's Build the Future Together!
 
-**TECHPROSPERA**
-
-*Innovate. Develop. Deliver.*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:003B8E,100:00D4FF&height=100&section=footer"/>
 
 </div>
