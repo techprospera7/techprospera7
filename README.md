@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./logo.png" width="200" alt="TECHPROSPERA Logo"/>
+<img src="https://github.com/techprospera7.png?size=400" width="200" alt="TECHPROSPERA Logo"/>
 
 # TECHPROSPERA
 
